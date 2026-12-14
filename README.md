@@ -205,3 +205,11 @@ Developed as a Data Analytics Portfolio Project using Python, SQL, and Power BI.
 **Project:** Swiggy Restaurant Data Analysis
 
 **Technologies:** Python | MySQL | Power BI | Excel
+Kaggle – Swiggy Restaurants Dataset
+
+Download Swiggy Dataset (Kaggle)
+- Dataset file: swiggy.csv
+- Format: CSV
+- Records: Approximately 148,541
+
+- https://www.kaggle.com/datasets/ashishjangra27/swiggy-restaurants-dataset
